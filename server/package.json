@@ -1,0 +1,14 @@
+{
+  "name": "@imu-dashboard/server",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch src/index.js",
+    "start": "node src/index.js"
+  },
+  "dependencies": {
+    "express": "^4.18.3",
+    "ws": "^8.18.0"
+  }
+}
